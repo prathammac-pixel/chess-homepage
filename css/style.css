@@ -1,0 +1,128 @@
+:root {
+    --green:#81b64c;
+    --green-dark:#69983b;
+    --ink:#262522;
+    --muted:#77766f;
+    --cream:#f7f6f2;
+    --dark:#302e2b;
+    --board-light:#eeeed2;
+    --board-dark:#769656;
+}
+* {
+    box-sizing:border-box;
+}
+html {
+    scroll-behavior:smooth;
+}
+body {
+    margin:0;
+    font-family:'Nunito Sans',Arial,sans-serif;
+    color:var(--ink);
+    background:#fff;
+}
+.site-header {
+    height:76px;
+    padding:0 max(calc((100% - 1180px)/2),5.5%);
+    display:flex;
+    align-items:center;
+    gap:55px;
+    background:#fff;
+    position:sticky;
+    top:0;
+    z-index:10;
+    box-shadow:0 1px 8px #0000000b;
+}
+.brand {
+    display:flex;
+    align-items:center;
+    gap:7px;
+    color:#333;
+    text-decoration:none;
+    font-size:28px;
+    font-weight:900;
+    letter-spacing:-1.5px;
+}
+.brand-mark {
+    font-size:31px;
+    color:var(--green);
+    line-height:1;
+}
+.brand-dot {
+    color:var(--green);
+}
+.main-nav {
+    display:flex;
+    gap:34px;
+    flex:1;
+}
+.main-nav a,.footer-bottom a {
+    font-size:15px;
+    font-weight:800;
+    color:#5b5a55;
+    text-decoration:none;
+    transition:color .2s;
+}
+.main-nav a:hover,.footer-bottom a:hover {
+    color:var(--green-dark);
+}
+.header-actions {
+    display:flex;
+    gap:12px;
+}
+.btn {
+    border:0;
+    border-radius:7px;
+    padding:11px 22px;
+    font:900 15px 'Nunito Sans',sans-serif;
+    cursor:pointer;
+    transition:transform .18s,background .18s,box-shadow .18s;
+}
+.btn:hover {
+    transform:translateY(-2px);
+}
+.btn-green {
+    background:var(--green);
+    color:white;
+    box-shadow:0 3px 0 #67933c;
+}
+.btn-green:hover {
+    background:var(--green-dark);
+    box-shadow:0 4px 0 #527c2f;
+}
+.btn-ghost {
+    background:#f1f0ec;
+    color:#4b4a45;
+}
+.btn-large {
+    padding:16px 27px;
+    font-size:17px;
+}
+.btn span {
+    font-size:21px;
+    margin-left:18px;
+}
+.menu-toggle {
+    display:none;
+    background:none;
+    border:0;
+    font-size:25px;
+}
+.hero {
+    min-height:565px;
+    background:var(--cream);
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    align-items:center;
+    padding:70px max(calc((100% - 1120px)/2),7%);
+    gap:55px;
+    position:relative;
+    overflow:hidden;
+}
+.hero-copy,.hero-visual {
+    position:relative;
+    z-index:1;
+}
+.eyebrow {
+    font-size:11px;
+    font-weight:900;
+    letter-spacing:1.5px;}
